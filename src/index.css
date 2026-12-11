@@ -12,7 +12,8 @@
   --color-cream: #fff7ee;
 }
 
-html, body { margin: 0; background: #f6e3f0; }
+html { background: #f6e3f0; }
+body { margin: 0; }
 body {
   font-family: var(--font-body);
   color: var(--color-plum);

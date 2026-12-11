@@ -73,7 +73,7 @@ export function Flame({ wind, out }: { wind: MotionValue<number>; out: boolean }
               transition={{ duration: 3.2, delay: 0.55 + i * 0.45, ease: 'easeOut' }}
               aria-hidden
             >
-              <path d={i % 2 ? 'M10,60 C2,48 18,38 10,26 C3,15 15,8 10,0' : 'M10,60 C18,48 2,38 10,26 C17,15 5,8 10,0'} stroke="#a89aa6" strokeWidth="3.2" fill="none" strokeLinecap="round" style={{ filter: 'blur(1.6px)' }} />
+              <path d={i % 2 ? 'M10,60 C2,48 18,38 10,26 C3,15 15,8 10,0' : 'M10,60 C18,48 2,38 10,26 C17,15 5,8 10,0'} stroke="#d4c8d2" strokeWidth="2.6" fill="none" strokeLinecap="round" style={{ filter: 'blur(1.6px)' }} />
             </motion.svg>
           ))}
       </AnimatePresence>

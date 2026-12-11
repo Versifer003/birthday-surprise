@@ -171,7 +171,7 @@ export function GiftSection() {
           transition={open ? { duration: 0.2 } : { rotate: { duration: 1.2, repeat: Infinity, repeatDelay: 2.4 }, default: { duration: 0.6 } }}
           whileTap={open ? undefined : { scale: 0.96 }}
         >
-          <div className="absolute bottom-0 left-1/2 h-4 w-44 -translate-x-1/2 translate-y-3 rounded-full bg-plum/20 blur-md" />
+          <motion.div className="absolute bottom-0 left-1/2 h-4 w-44 -translate-x-1/2 translate-y-3 rounded-full bg-plum/20 blur-md" animate={open ? { opacity: 0 } : {}} transition={{ delay: 0.9, duration: 0.8 }} />
           <motion.div
             className="absolute bottom-0 left-[10px] h-[136px] w-[180px] rounded-b-2xl rounded-t-md bg-gradient-to-br from-[#e9dbfb] via-[#d7c2f4] to-[#bba0e6] shadow-[inset_-14px_0_24px_-12px_rgba(90,50,120,.35)]"
             animate={open ? { opacity: 0.0, y: 30, scale: 0.9 } : {}}

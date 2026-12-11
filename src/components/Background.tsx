@@ -20,7 +20,7 @@ export const Background = memo(function Background({ bright }: { bright: boolean
       <div className="absolute -right-1/4 top-1/3 h-[65vmax] w-[65vmax] rounded-full opacity-50" style={{ background: 'radial-gradient(circle, #d6c3f6 0%, transparent 65%)' }} />
       <motion.div
         className="absolute inset-0"
-        style={{ background: 'radial-gradient(ellipse at 50% 45%, rgba(70,35,80,.08), rgba(55,25,70,.42))' }}
+        style={{ background: 'radial-gradient(ellipse at 50% 45%, rgba(120,70,150,.06), rgba(70,35,100,.34))' }}
         initial={false}
         animate={{ opacity: bright ? 0 : 1 }}
         transition={{ duration: 2.4, ease: 'easeInOut' }}
