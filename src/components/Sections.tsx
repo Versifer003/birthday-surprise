@@ -100,20 +100,9 @@ function PhotoCard({ photo, album, idx }: { photo: Photo; album: number; idx: nu
 export function GallerySection() {
   return (
     <section className="mx-auto max-w-5xl px-5 py-16 text-center">
-      <Heading>A FEW OF OUR MEMORIES</Heading>
-      <Divider />
       <div className="space-y-14">
         {ALBUMS.map((album, a) => (
           <div key={album.title}>
-            <motion.h3
-              className="mb-5 font-display text-2xl font-medium italic gold-text"
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-            >
-              {album.title}
-            </motion.h3>
             <div className={album.photos.length === 1 ? 'mx-auto max-w-[280px]' : 'mx-auto grid max-w-3xl grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3'}>
               {album.photos.map((p, i) => <PhotoCard key={i} photo={p} album={a} idx={i} />)}
             </div>
