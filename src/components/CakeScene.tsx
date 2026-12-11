@@ -59,7 +59,7 @@ export function CakeScene({ onBlownOut }: { onBlownOut: () => void }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, delay: 0.3 }}
       >
-        HAPPY BIRTHDAY,
+        HAPPY BIRTHDAY, NINI,
         <br />
         MY DEAR SISTER! 🎂
       </motion.h1>
