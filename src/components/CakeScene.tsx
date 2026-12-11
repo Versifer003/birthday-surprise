@@ -59,8 +59,8 @@ export function CakeScene({ onBlownOut }: { onBlownOut: () => void }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, delay: 0.3 }}
       >
-        HAPPY BIRTHDAY, NINI,
-        <br />
+        HAPPY BIRTHDAY,
+        <span className="gold-text block py-1 text-[1.35em] italic tracking-[0.08em]">Nini,</span>
         MY DEAR SISTER! 🎂
       </motion.h1>
 
