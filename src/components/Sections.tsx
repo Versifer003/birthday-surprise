@@ -114,7 +114,7 @@ export function GallerySection() {
             >
               {album.title}
             </motion.h3>
-            <div className="mx-auto grid max-w-3xl grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3">
+            <div className={album.photos.length === 1 ? 'mx-auto max-w-[280px]' : 'mx-auto grid max-w-3xl grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3'}>
               {album.photos.map((p, i) => <PhotoCard key={i} photo={p} album={a} idx={i} />)}
             </div>
           </div>

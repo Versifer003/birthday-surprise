@@ -7,31 +7,7 @@ export type Album = { title: string; photos: Photo[] }
 
 export const ALBUMS: Album[] = [
   {
-    title: 'Family photographs',
-    photos: [
-      { src: '', caption: 'Home is wherever we are together' },
-      { src: '', caption: 'Our favourite people' },
-    ],
-  },
-  {
-    title: 'Funny moments',
-    photos: [
-      { src: '', caption: 'The giggles that never stopped' },
-      { src: '', caption: "Nobody's watching, right?" },
-    ],
-  },
-  {
-    title: 'Special memories',
-    photos: [
-      { src: '', caption: 'Days we will never forget' },
-      { src: '', caption: 'Hearts full, always' },
-    ],
-  },
-  {
     title: 'Recent photographs',
-    photos: [
-      { src: 'photos/nini-1.webp', caption: 'Still shining, every day' },
-      { src: '', caption: 'And so many more to come' },
-    ],
+    photos: [{ src: 'photos/nini-1.webp', caption: 'Still shining, every day' }],
   },
 ]
